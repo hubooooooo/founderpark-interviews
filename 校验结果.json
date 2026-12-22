@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "checks": {
+    "manifest_articles": 463,
+    "markdown_files": 463,
+    "official_articles_byte_identical": 55,
+    "csv_rows": 463,
+    "total_body_chars": 6159957,
+    "years": {
+      "2022": 56,
+      "2023": 48,
+      "2024": 122,
+      "2025": 134,
+      "2026": 103
+    },
+    "source_counts": {
+      "微信公众号 Founder Park": 55,
+      "极客公园 · Founder Park": 215,
+      "智源社区 · @Fpark": 185,
+      "极客公园": 6,
+      "finance.sina.com.cn": 1,
+      "m.aitntnews.com": 1
+    },
+    "errors": 0
+  },
+  "errors_detail": []
+}
